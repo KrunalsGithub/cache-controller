@@ -1,6 +1,6 @@
-# COE 758: Memory Hierarchy — Cache Controller
+# Memory Hierarchy — Cache Controller
 
-A VHDL cache-controller project for COE 758, Digital Systems Engineering. The design was implemented on a Xilinx Spartan-3E FPGA by Krunal Patel and Rishi Patel.
+A VHDL cache-controller project. The design was implemented on a Xilinx Spartan-3E FPGA by Krunal Patel and Rishi Patel.
 
 ## Design
 

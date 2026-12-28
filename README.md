@@ -1,4 +1,4 @@
-# Memory Hierarchy — Cache Controller
+# CacheForge: FPGA Cache Controller
 
 A VHDL cache-controller project. The design was implemented on a Xilinx Spartan-3E FPGA by Krunal Patel and Rishi Patel.
 
